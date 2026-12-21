@@ -1,11 +1,3 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Puzzle Master – Privacy Policy</title>
-<style>
-body{font-family:system-ui,Arial,sans-serif;max-width:760px;margin:0 auto;padding:20px;line-height:1.6;color:#222}
-h1{color:#5b2bd9}h2{margin-top:28px;color:#3b2a8f}
-</style></head><body>
 <h1>Privacy Policy – Puzzle Master</h1>
 <p><b>Last updated:</b> December 21, 2026</p>
 <p>This Privacy Policy explains how the Android game <b>Puzzle Master</b> ("the app", "we") handles information. The app is published by <b>RJPixellabs</b>.</p>
